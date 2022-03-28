@@ -2,7 +2,9 @@
 Applications can be composed of modules. 
 Modules are independent unit for related functionality.
 
-![Micro Frontend Architecture](/img/frontend-dev/micro-frontend.png)
+<p align="center">
+<img width="715" alt="micro-frontend" src="https://user-images.githubusercontent.com/56133783/160376702-20f404e3-e39f-4531-aa53-b1b1b2c9be47.png">
+</p>
 
 ## What is Module?
 Module is a standalone unit with related functionality implemented for a feature.
