@@ -1,10 +1,3 @@
----
-sidebar_position: 1
-title: "Getting Started"
----
-
-<!-- ## Requirements -->
-
 ## Requirements :scroll:
 
 - Your machine should have [Yarn](https://classic.yarnpkg.com/en/docs/install/#windows-stable) or [Npm](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) installed.
