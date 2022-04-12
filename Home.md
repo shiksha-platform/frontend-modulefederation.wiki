@@ -6,6 +6,11 @@ Modules are independent unit for related functionality.
 <img width="715" alt="micro-frontend" src="https://user-images.githubusercontent.com/56133783/160376702-20f404e3-e39f-4531-aa53-b1b1b2c9be47.png">
 </p>
 
+## Terminologies
+
+![image](https://user-images.githubusercontent.com/56133783/162894191-1226a73e-b501-451d-aac3-fff035251234.png)
+
+
 ## What is Module?
 Module is a standalone unit with related functionality implemented for a feature.
 Module has a manifest file with the configuration for the module.
