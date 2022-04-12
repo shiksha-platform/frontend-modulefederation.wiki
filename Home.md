@@ -1,10 +1,4 @@
 # Shiksha Frontend Architecture
-Applications can be composed of modules. 
-Modules are independent unit for related functionality.
-
-<p align="center">
-<img width="715" alt="micro-frontend" src="https://user-images.githubusercontent.com/56133783/160376702-20f404e3-e39f-4531-aa53-b1b1b2c9be47.png">
-</p>
 
 ## Terminologies
 
@@ -36,4 +30,5 @@ Routes are navigated to remote module's exposed Page component
 ## Shiksha Common Library ```@shiska/common-lib```
 
 This is a UI components and Utility packages that can be reused across modules and applications
+
 
