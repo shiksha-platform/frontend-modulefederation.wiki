@@ -26,8 +26,13 @@ Pages are the navigate parts of the module. The page generally indicates the com
 
 
 ### Module
+
+<p align="center">
+   <img width="500" alt="pages" src="https://user-images.githubusercontent.com/56133783/162897362-0205d01d-58e7-4b6a-8351-bf94fedd1b22.png">
+   <img width="500" alt="pages" src="https://user-images.githubusercontent.com/56133783/162897369-510b976d-434e-4811-a824-be2762ad39c8.png">
+</p>
 Module is a standalone unit with related functionality implemented for a feature.
-Module has a manifest file with the configuration for the module.
+Module has a manifest file with the configuration for the module. Module is the combination of pages and in some cases module can also be a single page only.
 
 Example:
 
