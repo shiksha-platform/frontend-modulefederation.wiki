@@ -1,33 +1,30 @@
 ## Attendance Module
 
+
+### Student Attendance
+
 **Event Name:** Attendance
 
 ```
 {
-  distinctId: `candidate:${data?.phone_number}`,
+  distinctId: uuid,
   event: 'Attendance',
   properties: {
     type: "student",
     $set: {
-      actor: {
-        id: "student",
-        type: "User"
+      actor: {      
+        type: "Student"
       },
       context: {
         moduleType: "standalone"
       },
-      edata: {
+      data: {
         id: "id1",
         pageid: "end-page",
         subtype: "",
         type: "TOUCH"
       },
-      eid: "INTERACT",     
-      object: {
-        id: "id1",
-        type: "Content",
-        ver: "1.0"
-      },     
+      eid: "INTERACT",           
       timestamp: "2018-02-13T06:30:33.578Z",
     }
   }
