@@ -10,7 +10,7 @@ Start Time:
 ```
 {
   distinctId: uuid,
-  event: 'Start_Attendance',
+  event: 'START',
   properties: {
     type: "student",
     $set: {
@@ -20,7 +20,7 @@ Start Time:
       context: {
         moduleType: "standalone"
       },
-      data: {
+      edata: {
         id: "id1",        
         type: "TOUCH"
       },
@@ -35,19 +35,20 @@ End Time:
 ```
 {
   distinctId: uuid,
-  event: 'End_Attendance',
+  event: 'END',
   properties: {
     type: "student",
     $set: {
-      actor: {      
-        type: "Teacher"
+      actor: {
+        id: "user-id"
+        type: "teacher"
       },
       context: {
         moduleType: "standalone"
       },
-      data: {
+      edata: {
         id: "id1",        
-        type: "TOUCH"
+        type: "End Attendance"
       },
       eid: "END",           
       timestamp: "2018-02-13T06:30:33.578Z",
