@@ -3,7 +3,7 @@
 
 ### Student Attendance
 
-1. Teacher Time: Teacher has saved x minutes daily in taking attendance through the Shiksha Module
+**Teacher Time: Teacher has saved x minutes daily in taking attendance through the Shiksha Module**
 
 
 Start Time: 
