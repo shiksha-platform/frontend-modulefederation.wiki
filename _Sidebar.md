@@ -2,7 +2,8 @@
 ![Shiksha](https://user-images.githubusercontent.com/56133783/160356977-9ac42877-8551-4b95-9a97-0568e4e6b6a2.png)
 
 
-## [Getting Started](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Getting-Started)
+## Getting Started
+- [Installation Guide](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Getting-Started)
 
 ## Architecture
 - [Frontend Architecture](https://github.com/shiksha-platform/frontend-modulefederation/wiki)
