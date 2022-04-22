@@ -16,7 +16,7 @@ Atoms are the smallest possible components, such as buttons, titles, inputs or e
 
 <img width="654" alt="molecules" src="https://user-images.githubusercontent.com/56133783/162896221-eb3fde80-5d31-436b-8c8e-91a29e5f0609.png">
 
-They are the composition of one or more components of atoms. Here we begin to compose complex components and reuse some of those components. Molecules can have their own properties and create functionalities by using atoms, which don’t have any function or action by themselves and here we can mutate data provided to it.
+They are the composition of one or more atoms. Here we begin to compose complex components and reuse some of those components. Molecules can have their own properties and create functionalities by using atoms, which don’t have any function or action by themselves and here we can mutate data provided to it.
 
 ### Pages
 
