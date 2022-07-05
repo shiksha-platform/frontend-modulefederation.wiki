@@ -1,5 +1,5 @@
 
-As a application developer I have a feature module. Now I want to integrate this into my application (e.g. teacher-app). This page describes how to use the feature module's exposed component into app
+As a application developer I need a different features. To enable different features developer can use modules. To integrate modules into my application (e.g. teacher-app) following steps need to be required:
 
 ### What is a Host Applcation? 
 
