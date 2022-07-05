@@ -26,24 +26,13 @@ Module is a combination of one or more pages indicating the particular functiona
 - Can be integrated in the Shiksha Application.
 - Can be integrated in third party applications using Iframe or Web View.
 
-Each module has its own configurations and colour palette.
+Each module has its own configurations and colour palette. Modules can also use exposed components from other modules.
+
 
 <p>
    <img width="400" alt="pages" src="https://user-images.githubusercontent.com/56133783/162897362-0205d01d-58e7-4b6a-8351-bf94fedd1b22.png">
    <img width="400" alt="pages" src="https://user-images.githubusercontent.com/56133783/162897369-510b976d-434e-4811-a824-be2762ad39c8.png">
 </p>
-
-Example:
-
-We have a My Classes page in the teacher app and an Attendance page where the teacher marks attendance for the class. Instead of developing all the functionality in a single app, we create a ```ClassModule``` and ```Attendance``` module apps.
-```ClassModule``` implements a feature for the ```MyClasses``` page.
-```Attendance``` module implements a feature for the ```Attendance``` page. 
-The ```Attendance``` page is quite  generic which can be used to mark attendance of any entity like teacher, student etc.
-```teacher-app``` is host application which can reuse components from  ```ClassModule``` and ```Attendance```
-
-```ClassModule``` and ```Attendance``` can be hosted as standalone applications.
-
-Modules can also use exposed components from other modules.
 
 ### Application📚
 Application is composed of many feature modules such as teacher app consists of Attendance Module, Worksheet Module, Notification Module etc.
