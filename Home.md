@@ -17,7 +17,7 @@ Everything inside the page will be a component, and there will be a rule if any 
 
 <img width="650" alt="pages" src="https://user-images.githubusercontent.com/56133783/162896780-1e6841ea-de7c-435b-b13e-6328b37b320c.png">
 
-Pages are the navigate parts of the module. The page generally indicates the complete information of one of the piece of module. Example: View Worksheet, Question Bank will be the two separate pages in the worksheet module. At this stage, we can test the efficiency of the design system to analyse if all the atoms and molecules are independent enough or if we need to split them in smaller parts.
+Pages are the navigate parts of the module. The page generally indicates the complete information of one of the piece of module. Example: View Worksheet, Question Bank will be the two separate pages in the worksheet module. At this stage, we can test the efficiency of the design system to analyse if all the components are independent.
 
 
 ### Module
