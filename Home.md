@@ -2,21 +2,16 @@
 
 ## Terminologies
 
-![image](https://user-images.githubusercontent.com/56133783/162894191-1226a73e-b501-451d-aac3-fff035251234.png)
+![image](https://user-images.githubusercontent.com/56133783/177257403-ca64cfd4-df87-4381-b8c4-4f6fcd071e9d.png)
 
 
-### Atoms 
+### Components
 
-<img width="200" alt="atoms" src="https://user-images.githubusercontent.com/56133783/162895257-44efb1b6-bfd3-435b-a4b7-bb113018f8f4.png">
+Everything inside the page will be a component, and there will be a rule if any component is reused more than two times then it will be pushed to the `shiksha-ui` package. 
 
-Atoms are the smallest possible components, such as buttons, titles, inputs or event color pallets, animations, and fonts. They can be applied on any context, globally or within other modules, besides having many states, such as this example of button: disabled, hover, different sizes, etc. Atom act as dumb component in which we can't perform any data mutations.
-
-
-### Molecules
-
-<img width="654" alt="molecules" src="https://user-images.githubusercontent.com/56133783/162896221-eb3fde80-5d31-436b-8c8e-91a29e5f0609.png">
-
-They are the composition of one or more atoms. Here we begin to compose complex components and reuse some of those components. Molecules can have their own properties and create functionalities by using atoms, which don’t have any function or action by themselves and here we can mutate data provided to it.
+![Screenshot from 2022-07-05 11-05-38](https://user-images.githubusercontent.com/56133783/177256778-fe611be2-915f-406c-99fb-bf484b72a234.png)
+![Screenshot from 2022-07-05 11-05-28](https://user-images.githubusercontent.com/56133783/177256785-f6f3c887-06da-46ec-8704-b0712193663e.png)
+			
 
 ### Pages
 
@@ -47,14 +42,8 @@ The ```Attendance``` page is quite  generic which can be used to mark attendace 
 Module can also use exposed component from other module.
 
 ### Application
-Application is composed of many feature modules.
+Application is composed of many feature modules such as teacher app consits of Attendance Module, Worksheet Module, Notification Module etc.
 
-Application has Shell and Routes.
-
-Routes are navigated to remote module's exposed Page component
-
-## Shiksha Common Library ```@shiska/common-lib```
-
-This is a UI components and Utility packages that can be reused across modules and applications
+Example: https://sandbox.shikshaplatform.io/
 
 
