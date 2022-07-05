@@ -99,6 +99,8 @@ yarn start
 
 Browse - http://localhost:4000
 
+Host application will be run on port 4000.
+ 
 - Run standalone module in dev environment
 
 ```sh
