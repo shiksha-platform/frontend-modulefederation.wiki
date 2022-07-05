@@ -10,7 +10,7 @@ An application is a collection of different modules such as:
 ### Using module in host application?
 
 Example -
-I have ```feature-module-1``` module which exposes ```FeaturePage1``` page component. Now i want to load the ```FeaturePage1``` page into ```my-app-1``` at routes ```/feature1/:param1```
+I have ```feature-module-1``` module which exposes ```FeaturePage1``` page. Now I want to load the ```FeaturePage1``` page into ```my-app-1``` at routes ```/feature1/:param1```
 
 * Add module entry in application's ```modules.json```
 The port number must match to the port specifiied in module package's ```craco.confiig.js```
