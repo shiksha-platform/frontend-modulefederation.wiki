@@ -1,4 +1,4 @@
-## Terminologies
+## Terminologies🧐
 
 Shiksha frontend is made up from the following four terminologies:
 
