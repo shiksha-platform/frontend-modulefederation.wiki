@@ -3,6 +3,10 @@ As a application developer I need a different features. To enable different feat
 
 ### What is a Host Applcation? 
 
+An application is a collection of different modules such as:
+- Teacher application consists of Attendance Module, Notifications Module, Reports Module, Worsheet Module etc.
+- Mentor application consists of My Visits Module, My schools Module, My Learning Module etc.
+
 ### Using module in host application?
 
 Example -
