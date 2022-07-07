@@ -1,5 +1,5 @@
 
-As a application developer I need a different features. To enable different features developer can use modules. To integrate modules into my application (e.g. teacher-app) following steps need to be required:
+As a application developer I need a different features. To enable different features, developer can use modules. To integrate modules into my application (e.g. teacher-app) following steps need to be required:
 
 ### What is a Host Applcation? 
 
