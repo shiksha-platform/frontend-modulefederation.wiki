@@ -11,7 +11,7 @@ Module can be developed, tested as standalone as well as can be used in host app
 
 Example 
 
-Class Module can be tested as a standaolne application. If we browse url http://localhost:3001/my-classes it opens My Classes List page with class card. click on class card navigates to class details page. This functionaliity is developed in class module. The same module can also be iinttegrated into another host application ```"teacher-app"``` as http://localhost:4000/classes
+Class Module can be tested as a standalone application. If we opens My Classes List page on the classes port:3003, then we need to click on class card and navigates to class details page. This functionality is developed in class module. The same module can also be integrated into another host application ```"teacher-app"``` as http://localhost:4000/classes
 
 ### Create a new  "feature-module-1" module
 
