@@ -88,7 +88,7 @@ yarn install
 - Build @shiksha/common-lib
 
 ```
-lerna run build --scope=@shiksha/common-lib
+yarn workspace @shiksha/common-lib build
 ```
 
 - Run frontend application in dev environment
@@ -100,13 +100,3 @@ yarn start
 Browse - http://localhost:4000
 
 Host application will be run on port 4000.
- 
-- Run standalone module in dev environment
-
-```sh
-lerna run  start --scope=[module-name]
-// e.g.  to run attendance module
-lerna run  start --scope=attendance
-```
-
-Browse - http://localhost:[module port number]
