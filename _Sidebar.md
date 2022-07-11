@@ -10,7 +10,7 @@
    - [Application](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Host-Application)
    - [Module](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Feature-Module)
 - [Folder Structure](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Folder-Structure)
-- [Frontend Architecture](https://github.com/shiksha-platform/frontend-modulefederation/wiki)  
+- [Frontend Architecture](https://drive.google.com/file/d/1jwTYGH9QWxsFH_0_mMgo3dI50tZRsUGT/view)  
 
 ## Telemetry Spec
 - [Attendance](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Telemetry-Spec)
