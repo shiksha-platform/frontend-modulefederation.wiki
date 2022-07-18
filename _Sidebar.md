@@ -14,3 +14,6 @@
 
 ## Telemetry Spec
 - [Attendance](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Telemetry-Spec)
+
+## Config UI for new frontend module 
+- https://github.com/shiksha-platform/frontend-modulefederation/wiki/Frontend-Config-UI---Adding-a-new-module-config
