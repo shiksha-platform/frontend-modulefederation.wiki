@@ -5,7 +5,7 @@
 ## Getting Started
 - [Installation Guide](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Getting-Started)
 
-## Architecture
+## Tech Architecture 
 - [Terminologies](https://github.com/shiksha-platform/frontend-modulefederation/wiki)
    - [Application](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Host-Application)
    - [Module](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Feature-Module)
